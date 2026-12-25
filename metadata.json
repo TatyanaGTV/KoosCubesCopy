@@ -1,0 +1,6 @@
+{
+  "name": "Кубики Кооса",
+  "description": "Интерактивная методика оценки наглядно-действенного и пространственного мышления по тесту Кооса (субтест Векслера).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
